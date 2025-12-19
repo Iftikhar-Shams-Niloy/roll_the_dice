@@ -11,6 +11,7 @@
   <li>Displays a dice image</li>
   <li>A "Roll" button to roll the dice</li>
   <li>Dice image changes randomly and stops at a number</li>
+  <li>Dice rotates and moves in random direction (animation) while changing number</li>
 </ul>
 
 <h2>App Preview</h2>
